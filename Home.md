@@ -4,8 +4,10 @@ Combinatorial testing is a proven method for more effective software testing at 
 
 Quick Start - It's easy to learn the basics of this method!
 
-[3-page summary](http://csrc.nist.gov/groups/SNS/acts/documents/ieee-rs-atr.pdf)
-[Combinatorial and pairwise testing tutorial (81 pgs.)](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-142.pdf)
+[3-page summary](http://csrc.nist.gov/groups/SNS/acts/documents/ieee-rs-atr.pdf)  
+
+[Combinatorial and pairwise testing tutorial (81 pgs.)](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-142.pdf)  
+
 [Briefing slides (approx. 60 min)](http://csrc.nist.gov/groups/SNS/acts/documents/kuhn-cmu.pdf)
 
 FREELY AVAILABLE SOFTWARE: NIST provides combinatorial testing software free of charge and will remain free in the future. It is public domain; no license is required and there are no restrictions on use. NIST is an agency of the United States Government. For download instructions, please send a request with the name of your organization to Rick Kuhn, kuhn@nist.gov.
